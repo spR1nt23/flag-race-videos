@@ -1,0 +1,59 @@
+{
+ "seed": 901741,
+ "theme": "americas",
+ "countries": 23,
+ "winner": "Canada",
+ "podium": [
+  "Canada",
+  "Paraguay",
+  "Trinidad & Tobago"
+ ],
+ "duration": 48.9,
+ "courses": [
+  "cups",
+  "zigzag",
+  "plinko",
+  "hourglass",
+  "funnel"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Dominican Rep.",
+    "Argentina",
+    "Honduras",
+    "Brazil",
+    "El Salvador"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Uruguay",
+    "Colombia",
+    "Chile",
+    "Peru"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Haiti",
+    "Panama",
+    "Mexico",
+    "USA"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Cuba",
+    "Ecuador",
+    "Venezuela",
+    "Jamaica"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "seed": 580318,
+ "theme": "world",
+ "countries": 30,
+ "winner": "El Salvador",
+ "podium": [
+  "El Salvador",
+  "South Korea",
+  "Kenya"
+ ],
+ "duration": 47.8,
+ "courses": [
+  "zigzag",
+  "plinko",
+  "funnel",
+  "hourglass",
+  "cups"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Thailand",
+    "Syria",
+    "Romania",
+    "Israel",
+    "Estonia",
+    "Brazil"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Iceland",
+    "Libya",
+    "Ecuador",
+    "Netherlands",
+    "Austria",
+    "Switzerland"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Denmark",
+    "Singapore",
+    "Tanzania",
+    "Finland",
+    "Qatar",
+    "Nigeria"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Trinidad & Tobago",
+    "Mexico",
+    "Paraguay",
+    "Albania",
+    "Argentina",
+    "Spain"
+   ]
+  }
+ ]
+}

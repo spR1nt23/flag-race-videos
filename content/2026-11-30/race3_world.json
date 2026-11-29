@@ -1,0 +1,66 @@
+{
+ "seed": 736119,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Fiji",
+ "podium": [
+  "Fiji",
+  "Costa Rica",
+  "Ivory Coast"
+ ],
+ "duration": 47.3,
+ "courses": [
+  "zigzag",
+  "plinko",
+  "hourglass",
+  "funnel",
+  "cups"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Greece",
+    "France",
+    "Ireland",
+    "Lithuania",
+    "Guatemala",
+    "Panama"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Chile",
+    "Japan",
+    "Brazil",
+    "Mexico",
+    "Syria",
+    "Turkey"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Iran",
+    "Netherlands",
+    "Tunisia",
+    "Uzbekistan",
+    "Venezuela",
+    "Trinidad & Tobago"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Denmark",
+    "Switzerland",
+    "Germany",
+    "Portugal",
+    "Canada",
+    "Hungary"
+   ]
+  }
+ ]
+}
