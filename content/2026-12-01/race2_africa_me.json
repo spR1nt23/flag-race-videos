@@ -1,0 +1,66 @@
+{
+ "seed": 61084,
+ "theme": "africa_me",
+ "countries": 30,
+ "winner": "Egypt",
+ "podium": [
+  "Egypt",
+  "Nigeria",
+  "Uganda"
+ ],
+ "duration": 48.8,
+ "courses": [
+  "hourglass",
+  "cups",
+  "spinners",
+  "plinko",
+  "zigzag"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Lebanon",
+    "Mali",
+    "Kenya",
+    "UAE",
+    "Angola",
+    "Sudan"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Iran",
+    "Yemen",
+    "Turkey",
+    "Iraq",
+    "Tunisia",
+    "Ethiopia"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Cameroon",
+    "Ivory Coast",
+    "Tanzania",
+    "Jordan",
+    "South Africa",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Algeria",
+    "Syria",
+    "Morocco",
+    "Ghana",
+    "Israel",
+    "Libya"
+   ]
+  }
+ ]
+}

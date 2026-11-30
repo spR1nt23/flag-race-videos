@@ -1,0 +1,66 @@
+{
+ "seed": 792338,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Iceland",
+ "podium": [
+  "Iceland",
+  "South Korea",
+  "Angola"
+ ],
+ "duration": 48.9,
+ "courses": [
+  "hourglass",
+  "funnel",
+  "spinners",
+  "plinko",
+  "zigzag"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Cameroon",
+    "Guatemala",
+    "Sri Lanka",
+    "Panama",
+    "New Zealand",
+    "Indonesia"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Germany",
+    "Ireland",
+    "Turkey",
+    "Mali",
+    "Bahrain",
+    "Nepal"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Iraq",
+    "Slovenia",
+    "Argentina",
+    "Latvia",
+    "Jamaica",
+    "France"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Peru",
+    "Bangladesh",
+    "Croatia",
+    "Canada",
+    "Senegal",
+    "USA"
+   ]
+  }
+ ]
+}

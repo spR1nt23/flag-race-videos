@@ -1,0 +1,66 @@
+{
+ "seed": 414155,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Georgia",
+ "podium": [
+  "Georgia",
+  "Yemen",
+  "Uruguay"
+ ],
+ "duration": 48.6,
+ "courses": [
+  "zigzag",
+  "cups",
+  "spinners",
+  "funnel",
+  "plinko"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Cuba",
+    "Colombia",
+    "Chile",
+    "Lithuania",
+    "China",
+    "Uganda"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Spain",
+    "Latvia",
+    "Japan",
+    "Oman",
+    "Switzerland",
+    "Serbia"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Austria",
+    "Sudan",
+    "Portugal",
+    "Pakistan",
+    "Cameroon",
+    "Nepal"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Libya",
+    "Hungary",
+    "Saudi Arabia",
+    "Ecuador",
+    "Iran",
+    "Bangladesh"
+   ]
+  }
+ ]
+}
