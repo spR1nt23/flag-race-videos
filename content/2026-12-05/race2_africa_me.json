@@ -1,0 +1,66 @@
+{
+ "seed": 862693,
+ "theme": "africa_me",
+ "countries": 30,
+ "winner": "Libya",
+ "podium": [
+  "Libya",
+  "Ivory Coast",
+  "Ghana"
+ ],
+ "duration": 43.9,
+ "courses": [
+  "hourglass",
+  "cups",
+  "funnel",
+  "plinko",
+  "spinners"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Qatar",
+    "Israel",
+    "Oman",
+    "Ethiopia",
+    "South Africa",
+    "Sudan"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Egypt",
+    "Lebanon",
+    "UAE",
+    "Senegal",
+    "Bahrain",
+    "Mali"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Syria",
+    "Algeria",
+    "Uganda",
+    "Morocco",
+    "Cameroon",
+    "Tanzania"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Saudi Arabia",
+    "Yemen",
+    "Kenya",
+    "Angola",
+    "Jordan",
+    "Iran"
+   ]
+  }
+ ]
+}

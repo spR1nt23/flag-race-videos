@@ -1,0 +1,66 @@
+{
+ "seed": 343529,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Angola",
+ "podium": [
+  "Angola",
+  "Italy",
+  "Japan"
+ ],
+ "duration": 48.2,
+ "courses": [
+  "funnel",
+  "spinners",
+  "hourglass",
+  "zigzag",
+  "plinko"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Costa Rica",
+    "Mongolia",
+    "Greece",
+    "Haiti",
+    "Austria",
+    "Georgia"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Armenia",
+    "Hungary",
+    "Tanzania",
+    "Sweden",
+    "Albania",
+    "Azerbaijan"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Argentina",
+    "El Salvador",
+    "Chile",
+    "Tunisia",
+    "Syria",
+    "Cameroon"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Nigeria",
+    "Vietnam",
+    "Lithuania",
+    "China",
+    "Israel",
+    "New Zealand"
+   ]
+  }
+ ]
+}

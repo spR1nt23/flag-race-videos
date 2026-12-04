@@ -1,0 +1,66 @@
+{
+ "seed": 584007,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Senegal",
+ "podium": [
+  "Senegal",
+  "Jamaica",
+  "Mali"
+ ],
+ "duration": 46.4,
+ "courses": [
+  "spinners",
+  "plinko",
+  "hourglass",
+  "cups",
+  "zigzag"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Angola",
+    "Bulgaria",
+    "Honduras",
+    "Latvia",
+    "Turkey",
+    "Norway"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Serbia",
+    "Uganda",
+    "France",
+    "Uruguay",
+    "Fiji",
+    "Qatar"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Greece",
+    "Bangladesh",
+    "Kenya",
+    "Morocco",
+    "Dominican Rep.",
+    "Kuwait"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Bosnia",
+    "Ireland",
+    "Tanzania",
+    "Austria",
+    "Trinidad & Tobago",
+    "Nigeria"
+   ]
+  }
+ ]
+}
