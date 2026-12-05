@@ -1,0 +1,66 @@
+{
+ "seed": 572757,
+ "theme": "world",
+ "countries": 30,
+ "winner": "China",
+ "podium": [
+  "China",
+  "Uganda",
+  "Ireland"
+ ],
+ "duration": 48.0,
+ "courses": [
+  "zigzag",
+  "spinners",
+  "funnel",
+  "plinko",
+  "hourglass"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Israel",
+    "Portugal",
+    "Egypt",
+    "Dominican Rep.",
+    "Lithuania",
+    "Ecuador"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Guatemala",
+    "Indonesia",
+    "Chile",
+    "Ghana",
+    "Cuba",
+    "Italy"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Kuwait",
+    "Morocco",
+    "Uruguay",
+    "Iceland",
+    "Serbia",
+    "Belgium"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "South Korea",
+    "Switzerland",
+    "UAE",
+    "Senegal",
+    "Hungary",
+    "Bosnia"
+   ]
+  }
+ ]
+}

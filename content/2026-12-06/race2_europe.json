@@ -1,0 +1,66 @@
+{
+ "seed": 22513,
+ "theme": "europe",
+ "countries": 30,
+ "winner": "Norway",
+ "podium": [
+  "Norway",
+  "Lithuania",
+  "Switzerland"
+ ],
+ "duration": 47.3,
+ "courses": [
+  "hourglass",
+  "cups",
+  "plinko",
+  "zigzag",
+  "funnel"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Ireland",
+    "Denmark",
+    "Slovenia",
+    "Estonia",
+    "Czechia",
+    "Portugal"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "France",
+    "Latvia",
+    "Sweden",
+    "Romania",
+    "Serbia",
+    "Italy"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Bulgaria",
+    "Austria",
+    "Netherlands",
+    "Slovakia",
+    "Albania",
+    "Spain"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Georgia",
+    "Croatia",
+    "Greece",
+    "Poland",
+    "United Kingdom",
+    "Belgium"
+   ]
+  }
+ ]
+}

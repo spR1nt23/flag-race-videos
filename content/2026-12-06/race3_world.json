@@ -1,0 +1,66 @@
+{
+ "seed": 950186,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Philippines",
+ "podium": [
+  "Philippines",
+  "Libya",
+  "Bahrain"
+ ],
+ "duration": 46.2,
+ "courses": [
+  "zigzag",
+  "cups",
+  "spinners",
+  "funnel",
+  "hourglass"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Switzerland",
+    "Azerbaijan",
+    "Bolivia",
+    "Sudan",
+    "Oman",
+    "Pakistan"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Croatia",
+    "Belgium",
+    "Armenia",
+    "Honduras",
+    "Germany",
+    "Bangladesh"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Lithuania",
+    "Czechia",
+    "Thailand",
+    "Algeria",
+    "USA",
+    "Malaysia"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Slovakia",
+    "Lebanon",
+    "Ethiopia",
+    "Iran",
+    "Cuba",
+    "Sri Lanka"
+   ]
+  }
+ ]
+}
