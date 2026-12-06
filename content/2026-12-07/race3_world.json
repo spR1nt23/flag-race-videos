@@ -1,0 +1,66 @@
+{
+ "seed": 966546,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Ivory Coast",
+ "podium": [
+  "Ivory Coast",
+  "Estonia",
+  "Oman"
+ ],
+ "duration": 46.6,
+ "courses": [
+  "plinko",
+  "funnel",
+  "hourglass",
+  "cups",
+  "zigzag"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "El Salvador",
+    "Malaysia",
+    "Poland",
+    "Fiji",
+    "Armenia",
+    "Yemen"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Bosnia",
+    "Dominican Rep.",
+    "Venezuela",
+    "Pakistan",
+    "Australia",
+    "Panama"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Singapore",
+    "Uruguay",
+    "UAE",
+    "Sweden",
+    "United Kingdom",
+    "Canada"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Haiti",
+    "Slovenia",
+    "Honduras",
+    "Kazakhstan",
+    "Paraguay",
+    "Uganda"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "seed": 244763,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Austria",
+ "podium": [
+  "Austria",
+  "Sudan",
+  "Iceland"
+ ],
+ "duration": 47.4,
+ "courses": [
+  "cups",
+  "plinko",
+  "spinners",
+  "zigzag",
+  "hourglass"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Pakistan",
+    "Azerbaijan",
+    "Ivory Coast",
+    "Czechia",
+    "Costa Rica",
+    "New Zealand"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Paraguay",
+    "Cuba",
+    "Kenya",
+    "South Africa",
+    "Norway",
+    "Croatia"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Armenia",
+    "Slovenia",
+    "Honduras",
+    "Syria",
+    "Colombia",
+    "Australia"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Panama",
+    "Uzbekistan",
+    "Yemen",
+    "Chile",
+    "Qatar",
+    "Ethiopia"
+   ]
+  }
+ ]
+}

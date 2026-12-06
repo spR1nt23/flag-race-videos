@@ -1,0 +1,65 @@
+{
+ "seed": 480550,
+ "theme": "asia",
+ "countries": 29,
+ "winner": "Indonesia",
+ "podium": [
+  "Indonesia",
+  "Malaysia",
+  "Nepal"
+ ],
+ "duration": 47.2,
+ "courses": [
+  "zigzag",
+  "plinko",
+  "funnel",
+  "cups",
+  "spinners"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "South Korea",
+    "Bangladesh",
+    "Thailand",
+    "Singapore",
+    "Kazakhstan",
+    "Turkey"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Pakistan",
+    "Jordan",
+    "Saudi Arabia",
+    "Lebanon",
+    "Armenia",
+    "Uzbekistan"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Japan",
+    "Philippines",
+    "Georgia",
+    "Israel",
+    "China",
+    "UAE"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Mongolia",
+    "Azerbaijan",
+    "Iran",
+    "Vietnam",
+    "Sri Lanka"
+   ]
+  }
+ ]
+}
