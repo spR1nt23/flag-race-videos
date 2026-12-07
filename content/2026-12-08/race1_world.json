@@ -1,0 +1,66 @@
+{
+ "seed": 960711,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Hungary",
+ "podium": [
+  "Hungary",
+  "Bolivia",
+  "Latvia"
+ ],
+ "duration": 45.8,
+ "courses": [
+  "spinners",
+  "funnel",
+  "cups",
+  "zigzag",
+  "hourglass"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Malaysia",
+    "Brazil",
+    "Ethiopia",
+    "New Zealand",
+    "Australia",
+    "Greece"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Oman",
+    "Colombia",
+    "Vietnam",
+    "Czechia",
+    "South Korea",
+    "Venezuela"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Fiji",
+    "Kenya",
+    "Turkey",
+    "India",
+    "Trinidad & Tobago",
+    "France"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Nepal",
+    "South Africa",
+    "Yemen",
+    "Peru",
+    "Bangladesh",
+    "Japan"
+   ]
+  }
+ ]
+}

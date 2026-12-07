@@ -1,0 +1,66 @@
+{
+ "seed": 136111,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Ukraine",
+ "podium": [
+  "Ukraine",
+  "Portugal",
+  "Cameroon"
+ ],
+ "duration": 41.9,
+ "courses": [
+  "spinners",
+  "cups",
+  "plinko",
+  "hourglass",
+  "funnel"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Switzerland",
+    "Iran",
+    "India",
+    "Indonesia",
+    "Israel",
+    "Hungary"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Mali",
+    "Cuba",
+    "Haiti",
+    "Thailand",
+    "Estonia",
+    "Italy"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Algeria",
+    "Jordan",
+    "Oman",
+    "Slovakia",
+    "New Zealand",
+    "Canada"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Netherlands",
+    "Kenya",
+    "Costa Rica",
+    "Iceland",
+    "Albania",
+    "Mexico"
+   ]
+  }
+ ]
+}
