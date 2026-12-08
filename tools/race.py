@@ -236,6 +236,8 @@ def results_card(enc, ri, elim, start_place):
         border(ctx)
         enc.put(surf)
 
+MUST_HAVE = ["tr", "br", "us", "de", "in", "id", "mx"]
+
 def intro(enc, alive, theme):
     for f in range(int(FPS * 2.5)):
         surf, ctx = new_frame()
@@ -245,10 +247,9 @@ def intro(enc, alive, theme):
         text(ctx, f"{THEME_TITLE[theme]} MARBLE RACE", W / 2, 520, 50, align="center", rgb=(0.6, 0.85, 1), alpha=a)
         cols = 6
         for i, c in enumerate(alive):
-            al = max(0, min(1, (f - i * 0.8) / 5))
-            flag(ctx, c, 150 + (i % cols) * 156, 700 + (i // cols) * 160, 60, alpha=al)
+            flag(ctx, c, 150 + (i % cols) * 156, 700 + (i // cols) * 160, 60, alpha=a)   # all flags from the first second
         text(ctx, f"{len(alive)} countries  -  1 winner", W / 2, 1560, 56, align="center", alpha=a)
-        text(ctx, "Comment your country!", W / 2, 1680, 56, align="center", rgb=(0.7, 1, 0.7), alpha=a)
+        text(ctx, "Find your country!", W / 2, 1680, 64, align="center", rgb=(0.7, 1, 0.7), alpha=a)
         border(ctx)
         enc.put(surf)
 
@@ -283,7 +284,9 @@ def main():
     rng = random.Random(a.seed)
     pool = [c for c, _ in COUNTRIES] if a.theme == "world" else REGIONS[a.theme][:]
     n = min(30, len(pool))
-    alive = rng.sample(pool, n)
+    must = [c for c in MUST_HAVE if c in pool][:n]            # big audiences always in the race
+    alive = must + rng.sample([c for c in pool if c not in must], n - len(must))
+    rng.shuffle(alive)
     nrounds = 5
     k = n - 6                      # eliminated before the final, spread over 4 rounds
     elims = [k // 4 + (1 if i < k % 4 else 0) for i in range(4)] + [0]

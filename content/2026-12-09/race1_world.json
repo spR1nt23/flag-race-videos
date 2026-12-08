@@ -1,0 +1,66 @@
+{
+ "seed": 402956,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Bosnia",
+ "podium": [
+  "Bosnia",
+  "Thailand",
+  "Portugal"
+ ],
+ "duration": 45.9,
+ "courses": [
+  "cups",
+  "plinko",
+  "spinners",
+  "funnel",
+  "zigzag"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Japan",
+    "Lebanon",
+    "Indonesia",
+    "USA",
+    "Yemen",
+    "Belgium"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Mexico",
+    "Turkey",
+    "Kenya",
+    "Qatar",
+    "Bulgaria",
+    "India"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Fiji",
+    "Brazil",
+    "Germany",
+    "Spain",
+    "New Zealand",
+    "Kazakhstan"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Sudan",
+    "China",
+    "Oman",
+    "United Kingdom",
+    "Israel",
+    "Nepal"
+   ]
+  }
+ ]
+}

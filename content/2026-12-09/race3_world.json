@@ -1,0 +1,66 @@
+{
+ "seed": 462958,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Philippines",
+ "podium": [
+  "Philippines",
+  "Netherlands",
+  "USA"
+ ],
+ "duration": 41.7,
+ "courses": [
+  "hourglass",
+  "plinko",
+  "funnel",
+  "spinners",
+  "cups"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Trinidad & Tobago",
+    "Germany",
+    "Greece",
+    "Switzerland",
+    "Kenya",
+    "Serbia"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Sweden",
+    "Peru",
+    "Brazil",
+    "Australia",
+    "Thailand",
+    "Poland"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "India",
+    "Cameroon",
+    "Italy",
+    "Haiti",
+    "Bangladesh",
+    "Slovenia"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Bulgaria",
+    "Nepal",
+    "Lebanon",
+    "Japan",
+    "Ghana",
+    "Syria"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "seed": 31067,
+ "theme": "africa_me",
+ "countries": 30,
+ "winner": "Morocco",
+ "podium": [
+  "Morocco",
+  "Cameroon",
+  "Sudan"
+ ],
+ "duration": 46.5,
+ "courses": [
+  "hourglass",
+  "plinko",
+  "funnel",
+  "zigzag",
+  "cups"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Mali",
+    "Ethiopia",
+    "Israel",
+    "Egypt",
+    "Algeria",
+    "Angola"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Jordan",
+    "Tunisia",
+    "Uganda",
+    "Ivory Coast",
+    "Senegal",
+    "Kuwait"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Iraq",
+    "Libya",
+    "Kenya",
+    "Lebanon",
+    "Turkey",
+    "Qatar"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Iran",
+    "South Africa",
+    "Saudi Arabia",
+    "Bahrain",
+    "Yemen",
+    "Syria"
+   ]
+  }
+ ]
+}
