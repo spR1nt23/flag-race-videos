@@ -1,0 +1,66 @@
+{
+ "seed": 311777,
+ "theme": "europe",
+ "countries": 30,
+ "winner": "Lithuania",
+ "podium": [
+  "Lithuania",
+  "Finland",
+  "Latvia"
+ ],
+ "duration": 46.7,
+ "courses": [
+  "funnel",
+  "zigzag",
+  "plinko",
+  "cups",
+  "hourglass"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Iceland",
+    "Switzerland",
+    "Albania",
+    "Germany",
+    "Denmark",
+    "Spain"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Italy",
+    "United Kingdom",
+    "Bulgaria",
+    "Belgium",
+    "Netherlands",
+    "Estonia"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Hungary",
+    "France",
+    "Georgia",
+    "Armenia",
+    "Serbia",
+    "Azerbaijan"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Slovenia",
+    "Bosnia",
+    "Croatia",
+    "Poland",
+    "Romania",
+    "Sweden"
+   ]
+  }
+ ]
+}

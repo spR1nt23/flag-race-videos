@@ -1,0 +1,66 @@
+{
+ "seed": 496653,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Serbia",
+ "podium": [
+  "Serbia",
+  "India",
+  "Kuwait"
+ ],
+ "duration": 47.9,
+ "courses": [
+  "funnel",
+  "zigzag",
+  "cups",
+  "spinners",
+  "plinko"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "UAE",
+    "Australia",
+    "Mali",
+    "Mexico",
+    "Switzerland",
+    "United Kingdom"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Slovakia",
+    "China",
+    "Italy",
+    "Croatia",
+    "Belgium",
+    "Brazil"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Turkey",
+    "Panama",
+    "USA",
+    "Bosnia",
+    "Uganda",
+    "Peru"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "El Salvador",
+    "Armenia",
+    "Bulgaria",
+    "Morocco",
+    "Indonesia",
+    "Ethiopia"
+   ]
+  }
+ ]
+}

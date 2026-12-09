@@ -1,0 +1,66 @@
+{
+ "seed": 132799,
+ "theme": "world",
+ "countries": 30,
+ "winner": "USA",
+ "podium": [
+  "USA",
+  "Kazakhstan",
+  "Kenya"
+ ],
+ "duration": 48.3,
+ "courses": [
+  "spinners",
+  "funnel",
+  "zigzag",
+  "plinko",
+  "hourglass"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Croatia",
+    "Turkey",
+    "Serbia",
+    "Mexico",
+    "Lebanon",
+    "Argentina"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Slovakia",
+    "Philippines",
+    "New Zealand",
+    "Spain",
+    "Germany",
+    "Indonesia"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Panama",
+    "India",
+    "Brazil",
+    "Georgia",
+    "Netherlands",
+    "Romania"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Bulgaria",
+    "Egypt",
+    "Belgium",
+    "Morocco",
+    "Saudi Arabia",
+    "Fiji"
+   ]
+  }
+ ]
+}
