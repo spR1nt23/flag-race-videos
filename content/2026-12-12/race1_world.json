@@ -1,0 +1,66 @@
+{
+ "seed": 133348,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Croatia",
+ "podium": [
+  "Croatia",
+  "Mexico",
+  "Indonesia"
+ ],
+ "duration": 47.9,
+ "courses": [
+  "zigzag",
+  "spinners",
+  "hourglass",
+  "plinko",
+  "cups"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Ghana",
+    "Guatemala",
+    "Honduras",
+    "New Zealand",
+    "Singapore",
+    "Trinidad & Tobago"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Iraq",
+    "Turkey",
+    "Ireland",
+    "Saudi Arabia",
+    "Costa Rica",
+    "India"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Norway",
+    "Sweden",
+    "Poland",
+    "Bolivia",
+    "Latvia",
+    "Germany"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Oman",
+    "Bangladesh",
+    "Romania",
+    "Kazakhstan",
+    "Bulgaria",
+    "Uganda"
+   ]
+  }
+ ]
+}

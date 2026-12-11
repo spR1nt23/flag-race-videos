@@ -1,0 +1,66 @@
+{
+ "seed": 892422,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Brazil",
+ "podium": [
+  "Brazil",
+  "Ivory Coast",
+  "Tanzania"
+ ],
+ "duration": 49.1,
+ "courses": [
+  "zigzag",
+  "plinko",
+  "funnel",
+  "cups",
+  "hourglass"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Ukraine",
+    "Colombia",
+    "Bolivia",
+    "Mexico",
+    "Bahrain",
+    "Iceland"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "USA",
+    "China",
+    "Philippines",
+    "Uganda",
+    "Lebanon",
+    "India"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Angola",
+    "Indonesia",
+    "Tunisia",
+    "Serbia",
+    "Turkey",
+    "Mongolia"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Germany",
+    "Poland",
+    "Yemen",
+    "South Africa",
+    "Finland",
+    "Bosnia"
+   ]
+  }
+ ]
+}
