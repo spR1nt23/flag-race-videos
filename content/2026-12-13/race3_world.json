@@ -1,0 +1,66 @@
+{
+ "seed": 414299,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Libya",
+ "podium": [
+  "Libya",
+  "Morocco",
+  "India"
+ ],
+ "duration": 48.1,
+ "courses": [
+  "spinners",
+  "cups",
+  "zigzag",
+  "funnel",
+  "plinko"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Sri Lanka",
+    "Mexico",
+    "Austria",
+    "Slovakia",
+    "Qatar",
+    "Tunisia"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Jordan",
+    "Germany",
+    "Saudi Arabia",
+    "Slovenia",
+    "Uruguay",
+    "Turkey"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Lebanon",
+    "Indonesia",
+    "Trinidad & Tobago",
+    "Latvia",
+    "Brazil",
+    "UAE"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Czechia",
+    "Iceland",
+    "Mongolia",
+    "South Africa",
+    "France",
+    "Ireland"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "seed": 230947,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Nepal",
+ "podium": [
+  "Nepal",
+  "Yemen",
+  "Haiti"
+ ],
+ "duration": 47.1,
+ "courses": [
+  "funnel",
+  "hourglass",
+  "plinko",
+  "zigzag",
+  "cups"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Slovenia",
+    "Greece",
+    "Switzerland",
+    "Netherlands",
+    "Czechia",
+    "Indonesia"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Romania",
+    "Kazakhstan",
+    "Mexico",
+    "Poland",
+    "Ethiopia",
+    "Vietnam"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Turkey",
+    "New Zealand",
+    "Brazil",
+    "Paraguay",
+    "Morocco",
+    "Trinidad & Tobago"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Kuwait",
+    "USA",
+    "Ivory Coast",
+    "India",
+    "Panama",
+    "Albania"
+   ]
+  }
+ ]
+}

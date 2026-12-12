@@ -1,0 +1,66 @@
+{
+ "seed": 794847,
+ "theme": "africa_me",
+ "countries": 30,
+ "winner": "Uganda",
+ "podium": [
+  "Uganda",
+  "UAE",
+  "Lebanon"
+ ],
+ "duration": 45.5,
+ "courses": [
+  "funnel",
+  "spinners",
+  "hourglass",
+  "cups",
+  "zigzag"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Libya",
+    "Saudi Arabia",
+    "Yemen",
+    "Morocco",
+    "Israel",
+    "Tunisia"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Iran",
+    "Qatar",
+    "Ghana",
+    "Kenya",
+    "Senegal",
+    "Sudan"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Egypt",
+    "Nigeria",
+    "Oman",
+    "Mali",
+    "South Africa",
+    "Iraq"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Tanzania",
+    "Turkey",
+    "Jordan",
+    "Algeria",
+    "Ethiopia",
+    "Cameroon"
+   ]
+  }
+ ]
+}
