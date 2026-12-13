@@ -1,0 +1,66 @@
+{
+ "seed": 835664,
+ "theme": "europe",
+ "countries": 30,
+ "winner": "Germany",
+ "podium": [
+  "Germany",
+  "Romania",
+  "Italy"
+ ],
+ "duration": 48.5,
+ "courses": [
+  "zigzag",
+  "spinners",
+  "hourglass",
+  "funnel",
+  "cups"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Poland",
+    "Slovakia",
+    "Norway",
+    "Czechia",
+    "Slovenia",
+    "Sweden"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Armenia",
+    "Bulgaria",
+    "Portugal",
+    "Croatia",
+    "United Kingdom",
+    "Lithuania"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Ukraine",
+    "Bosnia",
+    "Finland",
+    "Switzerland",
+    "Georgia",
+    "Hungary"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Turkey",
+    "France",
+    "Denmark",
+    "Greece",
+    "Netherlands",
+    "Ireland"
+   ]
+  }
+ ]
+}

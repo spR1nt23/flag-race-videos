@@ -1,0 +1,66 @@
+{
+ "seed": 494828,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Mongolia",
+ "podium": [
+  "Mongolia",
+  "Ghana",
+  "Syria"
+ ],
+ "duration": 49.4,
+ "courses": [
+  "zigzag",
+  "hourglass",
+  "funnel",
+  "spinners",
+  "plinko"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Vietnam",
+    "Indonesia",
+    "Kazakhstan",
+    "Uganda",
+    "Oman",
+    "Germany"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "India",
+    "Tanzania",
+    "Canada",
+    "Mexico",
+    "Bolivia",
+    "Nigeria"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Philippines",
+    "Malaysia",
+    "Turkey",
+    "Tunisia",
+    "USA",
+    "United Kingdom"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Serbia",
+    "Pakistan",
+    "Brazil",
+    "Bangladesh",
+    "Ethiopia",
+    "Norway"
+   ]
+  }
+ ]
+}

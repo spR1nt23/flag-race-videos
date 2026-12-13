@@ -1,0 +1,66 @@
+{
+ "seed": 325597,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Germany",
+ "podium": [
+  "Germany",
+  "Trinidad & Tobago",
+  "Senegal"
+ ],
+ "duration": 50.1,
+ "courses": [
+  "hourglass",
+  "zigzag",
+  "plinko",
+  "spinners",
+  "funnel"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Bosnia",
+    "Nigeria",
+    "Belgium",
+    "Poland",
+    "Mexico",
+    "El Salvador"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "India",
+    "USA",
+    "Iran",
+    "Cameroon",
+    "Argentina",
+    "Brazil"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Lithuania",
+    "South Africa",
+    "Dominican Rep.",
+    "Kenya",
+    "Albania",
+    "Serbia"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Uzbekistan",
+    "Indonesia",
+    "Turkey",
+    "Slovenia",
+    "Vietnam",
+    "Syria"
+   ]
+  }
+ ]
+}
