@@ -1,0 +1,66 @@
+{
+ "seed": 444296,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Uganda",
+ "podium": [
+  "Uganda",
+  "Lebanon",
+  "Mexico"
+ ],
+ "duration": 47.6,
+ "courses": [
+  "cups",
+  "hourglass",
+  "zigzag",
+  "plinko",
+  "spinners"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Iceland",
+    "Ivory Coast",
+    "Ethiopia",
+    "Cuba",
+    "Venezuela",
+    "Uruguay"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Malaysia",
+    "Ireland",
+    "South Africa",
+    "India",
+    "Indonesia",
+    "Morocco"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Jamaica",
+    "Germany",
+    "Czechia",
+    "Brazil",
+    "Ukraine",
+    "USA"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Azerbaijan",
+    "Peru",
+    "France",
+    "Japan",
+    "Mali",
+    "Turkey"
+   ]
+  }
+ ]
+}

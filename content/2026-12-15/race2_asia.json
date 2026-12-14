@@ -1,0 +1,65 @@
+{
+ "seed": 52960,
+ "theme": "asia",
+ "countries": 29,
+ "winner": "Azerbaijan",
+ "podium": [
+  "Azerbaijan",
+  "Indonesia",
+  "Nepal"
+ ],
+ "duration": 47.5,
+ "courses": [
+  "plinko",
+  "cups",
+  "spinners",
+  "zigzag",
+  "funnel"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Sri Lanka",
+    "Armenia",
+    "Turkey",
+    "India",
+    "Mongolia",
+    "Philippines"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Vietnam",
+    "Kazakhstan",
+    "Japan",
+    "UAE",
+    "Iraq",
+    "Singapore"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Bangladesh",
+    "Saudi Arabia",
+    "Uzbekistan",
+    "Iran",
+    "Lebanon",
+    "Malaysia"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "China",
+    "Thailand",
+    "Pakistan",
+    "Georgia",
+    "Jordan"
+   ]
+  }
+ ]
+}

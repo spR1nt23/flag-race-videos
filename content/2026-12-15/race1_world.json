@@ -1,0 +1,66 @@
+{
+ "seed": 876830,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Venezuela",
+ "podium": [
+  "Venezuela",
+  "Italy",
+  "Libya"
+ ],
+ "duration": 47.2,
+ "courses": [
+  "spinners",
+  "hourglass",
+  "plinko",
+  "funnel",
+  "zigzag"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Ethiopia",
+    "Germany",
+    "Croatia",
+    "Poland",
+    "Kazakhstan",
+    "Israel"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Slovakia",
+    "Tanzania",
+    "Brazil",
+    "India",
+    "Iceland",
+    "Tunisia"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Mexico",
+    "USA",
+    "Angola",
+    "Armenia",
+    "Mongolia",
+    "Qatar"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Egypt",
+    "Indonesia",
+    "Honduras",
+    "Turkey",
+    "Colombia",
+    "Senegal"
+   ]
+  }
+ ]
+}
