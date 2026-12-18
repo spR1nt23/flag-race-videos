@@ -1,0 +1,66 @@
+{
+ "seed": 376853,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Paraguay",
+ "podium": [
+  "Paraguay",
+  "Armenia",
+  "South Korea"
+ ],
+ "duration": 48.4,
+ "courses": [
+  "cups",
+  "zigzag",
+  "spinners",
+  "plinko",
+  "hourglass"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "UAE",
+    "Lebanon",
+    "Estonia",
+    "Malaysia",
+    "Ukraine",
+    "South Africa"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Slovakia",
+    "Canada",
+    "India",
+    "Pakistan",
+    "Syria",
+    "Jordan"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Brazil",
+    "Tanzania",
+    "Azerbaijan",
+    "Venezuela",
+    "Mali",
+    "Iran"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Turkey",
+    "Austria",
+    "Ghana",
+    "Mexico",
+    "USA",
+    "Germany"
+   ]
+  }
+ ]
+}

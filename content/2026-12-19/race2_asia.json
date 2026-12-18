@@ -1,0 +1,65 @@
+{
+ "seed": 267463,
+ "theme": "asia",
+ "countries": 29,
+ "winner": "Iran",
+ "podium": [
+  "Iran",
+  "Mongolia",
+  "Singapore"
+ ],
+ "duration": 47.0,
+ "courses": [
+  "hourglass",
+  "funnel",
+  "zigzag",
+  "plinko",
+  "cups"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "South Korea",
+    "Thailand",
+    "Pakistan",
+    "Japan",
+    "Indonesia",
+    "Bangladesh"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Lebanon",
+    "Turkey",
+    "India",
+    "Sri Lanka",
+    "UAE",
+    "Uzbekistan"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Saudi Arabia",
+    "Jordan",
+    "Qatar",
+    "Philippines",
+    "Kazakhstan",
+    "Malaysia"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Israel",
+    "China",
+    "Iraq",
+    "Nepal",
+    "Azerbaijan"
+   ]
+  }
+ ]
+}

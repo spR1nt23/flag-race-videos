@@ -1,0 +1,66 @@
+{
+ "seed": 382329,
+ "theme": "world",
+ "countries": 30,
+ "winner": "UAE",
+ "podium": [
+  "UAE",
+  "Uzbekistan",
+  "Bahrain"
+ ],
+ "duration": 47.9,
+ "courses": [
+  "funnel",
+  "zigzag",
+  "hourglass",
+  "plinko",
+  "spinners"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Angola",
+    "India",
+    "Jamaica",
+    "USA",
+    "Israel",
+    "Sudan"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Brazil",
+    "Mali",
+    "Armenia",
+    "Nepal",
+    "Germany",
+    "Trinidad & Tobago"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Georgia",
+    "Bangladesh",
+    "Lithuania",
+    "Jordan",
+    "Mexico",
+    "Norway"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Venezuela",
+    "Ivory Coast",
+    "Philippines",
+    "Turkey",
+    "Egypt",
+    "Finland"
+   ]
+  }
+ ]
+}
