@@ -1,0 +1,66 @@
+{
+ "seed": 282045,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Qatar",
+ "podium": [
+  "Qatar",
+  "Slovenia",
+  "Canada"
+ ],
+ "duration": 46.5,
+ "courses": [
+  "spinners",
+  "plinko",
+  "hourglass",
+  "funnel",
+  "zigzag"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Brazil",
+    "Iran",
+    "Spain",
+    "Singapore",
+    "Ukraine",
+    "Bahrain"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Bulgaria",
+    "France",
+    "Uganda",
+    "Bolivia",
+    "Yemen",
+    "India"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "New Zealand",
+    "Colombia",
+    "Germany",
+    "Panama",
+    "Angola",
+    "Norway"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "South Korea",
+    "USA",
+    "Paraguay",
+    "Indonesia",
+    "Turkey",
+    "Honduras"
+   ]
+  }
+ ]
+}

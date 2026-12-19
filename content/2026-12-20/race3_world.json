@@ -1,0 +1,66 @@
+{
+ "seed": 988087,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Switzerland",
+ "podium": [
+  "Switzerland",
+  "Mexico",
+  "Latvia"
+ ],
+ "duration": 46.2,
+ "courses": [
+  "funnel",
+  "spinners",
+  "cups",
+  "zigzag",
+  "hourglass"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Mali",
+    "Tunisia",
+    "Ukraine",
+    "Peru",
+    "Croatia",
+    "USA"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "China",
+    "Haiti",
+    "Japan",
+    "Bolivia",
+    "Cameroon",
+    "Armenia"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Denmark",
+    "Georgia",
+    "Colombia",
+    "Brazil",
+    "Estonia",
+    "Turkey"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Pakistan",
+    "Germany",
+    "Singapore",
+    "Vietnam",
+    "India",
+    "Norway"
+   ]
+  }
+ ]
+}

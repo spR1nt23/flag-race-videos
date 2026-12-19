@@ -1,0 +1,59 @@
+{
+ "seed": 777402,
+ "theme": "americas",
+ "countries": 23,
+ "winner": "Brazil",
+ "podium": [
+  "Brazil",
+  "Honduras",
+  "Guatemala"
+ ],
+ "duration": 46.3,
+ "courses": [
+  "zigzag",
+  "funnel",
+  "hourglass",
+  "plinko",
+  "cups"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Venezuela",
+    "Peru",
+    "Bolivia",
+    "Paraguay",
+    "Costa Rica"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Ecuador",
+    "Haiti",
+    "USA",
+    "Canada"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Colombia",
+    "Argentina",
+    "Mexico",
+    "Panama"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Dominican Rep.",
+    "Chile",
+    "Trinidad & Tobago",
+    "El Salvador"
+   ]
+  }
+ ]
+}
