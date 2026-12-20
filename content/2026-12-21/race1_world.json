@@ -1,0 +1,66 @@
+{
+ "seed": 882760,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Mexico",
+ "podium": [
+  "Mexico",
+  "Brazil",
+  "Iceland"
+ ],
+ "duration": 47.6,
+ "courses": [
+  "cups",
+  "zigzag",
+  "funnel",
+  "spinners",
+  "hourglass"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Mongolia",
+    "Philippines",
+    "Peru",
+    "Indonesia",
+    "Norway",
+    "Dominican Rep."
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "El Salvador",
+    "Australia",
+    "Sudan",
+    "Turkey",
+    "Hungary",
+    "Germany"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Haiti",
+    "Switzerland",
+    "Armenia",
+    "Lebanon",
+    "Saudi Arabia",
+    "Nigeria"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Austria",
+    "Finland",
+    "Jamaica",
+    "Belgium",
+    "Romania",
+    "Poland"
+   ]
+  }
+ ]
+}

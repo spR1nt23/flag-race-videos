@@ -1,0 +1,66 @@
+{
+ "seed": 330169,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Uruguay",
+ "podium": [
+  "Uruguay",
+  "Bulgaria",
+  "Germany"
+ ],
+ "duration": 48.5,
+ "courses": [
+  "zigzag",
+  "spinners",
+  "cups",
+  "plinko",
+  "hourglass"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "South Africa",
+    "Indonesia",
+    "Oman",
+    "Colombia",
+    "Bosnia",
+    "Israel"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Denmark",
+    "Brazil",
+    "Kazakhstan",
+    "Nepal",
+    "Paraguay",
+    "Croatia"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Albania",
+    "Mexico",
+    "Morocco",
+    "Turkey",
+    "India",
+    "Sweden"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "USA",
+    "Austria",
+    "Venezuela",
+    "Ghana",
+    "Tanzania",
+    "Iraq"
+   ]
+  }
+ ]
+}

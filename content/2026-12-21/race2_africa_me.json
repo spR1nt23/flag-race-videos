@@ -1,0 +1,66 @@
+{
+ "seed": 37052,
+ "theme": "africa_me",
+ "countries": 30,
+ "winner": "Tunisia",
+ "podium": [
+  "Tunisia",
+  "Yemen",
+  "Ivory Coast"
+ ],
+ "duration": 42.3,
+ "courses": [
+  "cups",
+  "hourglass",
+  "plinko",
+  "spinners",
+  "funnel"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Iraq",
+    "Iran",
+    "Sudan",
+    "Syria",
+    "Bahrain",
+    "Ethiopia"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Israel",
+    "Libya",
+    "Senegal",
+    "Qatar",
+    "Jordan",
+    "Mali"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Morocco",
+    "Saudi Arabia",
+    "Turkey",
+    "Cameroon",
+    "Oman",
+    "Kuwait"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "South Africa",
+    "Lebanon",
+    "Tanzania",
+    "Uganda",
+    "Kenya",
+    "Nigeria"
+   ]
+  }
+ ]
+}
