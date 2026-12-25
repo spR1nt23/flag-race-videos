@@ -1,0 +1,66 @@
+{
+ "seed": 340881,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Italy",
+ "podium": [
+  "Italy",
+  "Germany",
+  "Panama"
+ ],
+ "duration": 43.2,
+ "courses": [
+  "spinners",
+  "hourglass",
+  "funnel",
+  "cups",
+  "plinko"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Fiji",
+    "Iran",
+    "Netherlands",
+    "Slovenia",
+    "South Korea",
+    "Malaysia"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "USA",
+    "Slovakia",
+    "United Kingdom",
+    "Philippines",
+    "Thailand",
+    "Poland"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Iceland",
+    "Turkey",
+    "Indonesia",
+    "Azerbaijan",
+    "Honduras",
+    "Albania"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Bangladesh",
+    "El Salvador",
+    "Saudi Arabia",
+    "Georgia",
+    "India",
+    "Libya"
+   ]
+  }
+ ]
+}

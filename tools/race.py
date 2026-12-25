@@ -121,7 +121,7 @@ def flag(ctx, code, x, y, r, alpha=1.0):
     ctx.save(); ctx.arc(x, y, r, 0, 2 * math.pi); ctx.clip()
     ctx.translate(x - r, y - r); ctx.scale(sc, sc)
     ctx.set_source_surface(img, 0, 0); ctx.paint_with_alpha(alpha); ctx.restore()
-    ctx.set_line_width(2); ctx.set_source_rgba(0, 0, 0, 0.55 * alpha)
+    ctx.set_line_width(3 if r > 40 else 2); ctx.set_source_rgba(0.8, 0.8, 0.8, alpha)   # light ring: black stripes stay visible on black
     ctx.arc(x, y, r, 0, 2 * math.pi); ctx.stroke()
 
 def border(ctx):
@@ -241,7 +241,7 @@ MUST_HAVE = ["tr", "br", "us", "de", "in", "id", "mx"]
 def intro(enc, alive, theme):
     for f in range(int(FPS * 2.5)):
         surf, ctx = new_frame()
-        a = min(1, f / 8)
+        a = 1   # hook fully visible on the very first frame
         text(ctx, "WHICH COUNTRY", W / 2, 300, 96, align="center", alpha=a)
         text(ctx, "WINS?", W / 2, 420, 120, align="center", rgb=YELLOW, alpha=a)
         text(ctx, f"{THEME_TITLE[theme]} MARBLE RACE", W / 2, 520, 50, align="center", rgb=(0.6, 0.85, 1), alpha=a)

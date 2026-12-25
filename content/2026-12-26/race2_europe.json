@@ -1,0 +1,66 @@
+{
+ "seed": 14277,
+ "theme": "europe",
+ "countries": 30,
+ "winner": "Romania",
+ "podium": [
+  "Romania",
+  "Slovenia",
+  "Austria"
+ ],
+ "duration": 49.1,
+ "courses": [
+  "hourglass",
+  "plinko",
+  "zigzag",
+  "funnel",
+  "spinners"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "France",
+    "Finland",
+    "Ireland",
+    "Hungary",
+    "Slovakia",
+    "Estonia"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Spain",
+    "Latvia",
+    "Italy",
+    "Sweden",
+    "Bulgaria",
+    "Croatia"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Iceland",
+    "Portugal",
+    "Ukraine",
+    "Switzerland",
+    "United Kingdom",
+    "Poland"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Germany",
+    "Belgium",
+    "Norway",
+    "Turkey",
+    "Azerbaijan",
+    "Denmark"
+   ]
+  }
+ ]
+}
