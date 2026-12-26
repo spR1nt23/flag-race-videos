@@ -1,0 +1,65 @@
+{
+ "seed": 365885,
+ "theme": "asia",
+ "countries": 29,
+ "winner": "Israel",
+ "podium": [
+  "Israel",
+  "Indonesia",
+  "Vietnam"
+ ],
+ "duration": 49.3,
+ "courses": [
+  "zigzag",
+  "plinko",
+  "spinners",
+  "hourglass",
+  "funnel"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Bangladesh",
+    "Thailand",
+    "Iran",
+    "Sri Lanka",
+    "Pakistan",
+    "Malaysia"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "China",
+    "Philippines",
+    "UAE",
+    "Lebanon",
+    "Qatar",
+    "Nepal"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Azerbaijan",
+    "Kazakhstan",
+    "Turkey",
+    "Japan",
+    "Uzbekistan",
+    "Singapore"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Mongolia",
+    "South Korea",
+    "Jordan",
+    "India",
+    "Iraq"
+   ]
+  }
+ ]
+}

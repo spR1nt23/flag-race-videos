@@ -1,0 +1,66 @@
+{
+ "seed": 842357,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Sri Lanka",
+ "podium": [
+  "Sri Lanka",
+  "Iceland",
+  "Algeria"
+ ],
+ "duration": 47.0,
+ "courses": [
+  "hourglass",
+  "funnel",
+  "spinners",
+  "plinko",
+  "zigzag"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Angola",
+    "Honduras",
+    "Denmark",
+    "Turkey",
+    "Finland",
+    "Australia"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Yemen",
+    "Mexico",
+    "Brazil",
+    "Costa Rica",
+    "Bahrain",
+    "Peru"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Paraguay",
+    "Armenia",
+    "UAE",
+    "El Salvador",
+    "India",
+    "Bosnia"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Indonesia",
+    "Germany",
+    "USA",
+    "Ireland",
+    "Jordan",
+    "Tanzania"
+   ]
+  }
+ ]
+}

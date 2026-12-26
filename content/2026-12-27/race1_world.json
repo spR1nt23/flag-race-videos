@@ -1,0 +1,66 @@
+{
+ "seed": 179013,
+ "theme": "world",
+ "countries": 30,
+ "winner": "USA",
+ "podium": [
+  "USA",
+  "Uruguay",
+  "Thailand"
+ ],
+ "duration": 48.5,
+ "courses": [
+  "plinko",
+  "spinners",
+  "zigzag",
+  "hourglass",
+  "cups"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Ghana",
+    "South Africa",
+    "Turkey",
+    "Paraguay",
+    "Portugal",
+    "Ecuador"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Yemen",
+    "Sweden",
+    "Mexico",
+    "Bosnia",
+    "Germany",
+    "Algeria"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Saudi Arabia",
+    "Italy",
+    "Kuwait",
+    "Costa Rica",
+    "South Korea",
+    "Indonesia"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Greece",
+    "Latvia",
+    "Brazil",
+    "United Kingdom",
+    "India",
+    "Uganda"
+   ]
+  }
+ ]
+}
