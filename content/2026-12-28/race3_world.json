@@ -1,0 +1,66 @@
+{
+ "seed": 385294,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Honduras",
+ "podium": [
+  "Honduras",
+  "South Korea",
+  "Georgia"
+ ],
+ "duration": 48.0,
+ "courses": [
+  "zigzag",
+  "spinners",
+  "cups",
+  "funnel",
+  "plinko"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Cameroon",
+    "Panama",
+    "Mexico",
+    "Pakistan",
+    "Nepal",
+    "USA"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Norway",
+    "Brazil",
+    "France",
+    "Paraguay",
+    "Czechia",
+    "Portugal"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Indonesia",
+    "Turkey",
+    "India",
+    "Senegal",
+    "Malaysia",
+    "Venezuela"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Ethiopia",
+    "Uruguay",
+    "Germany",
+    "Ivory Coast",
+    "South Africa",
+    "Yemen"
+   ]
+  }
+ ]
+}

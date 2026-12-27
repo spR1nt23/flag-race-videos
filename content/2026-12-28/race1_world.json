@@ -1,0 +1,66 @@
+{
+ "seed": 535550,
+ "theme": "world",
+ "countries": 30,
+ "winner": "India",
+ "podium": [
+  "India",
+  "Sudan",
+  "Mongolia"
+ ],
+ "duration": 47.3,
+ "courses": [
+  "hourglass",
+  "cups",
+  "plinko",
+  "zigzag",
+  "spinners"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Hungary",
+    "USA",
+    "Turkey",
+    "Belgium",
+    "Brazil",
+    "Senegal"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Trinidad & Tobago",
+    "Kenya",
+    "Greece",
+    "Philippines",
+    "Panama",
+    "Germany"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Mali",
+    "Uganda",
+    "Mexico",
+    "South Korea",
+    "Bosnia",
+    "Paraguay"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "China",
+    "Dominican Rep.",
+    "Haiti",
+    "Nepal",
+    "Ghana",
+    "France"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "seed": 785805,
+ "theme": "americas",
+ "countries": 23,
+ "winner": "Trinidad & Tobago",
+ "podium": [
+  "Trinidad & Tobago",
+  "Honduras",
+  "Jamaica"
+ ],
+ "duration": 45.8,
+ "courses": [
+  "funnel",
+  "zigzag",
+  "cups",
+  "hourglass",
+  "spinners"
+ ],
+ "music": null,
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Paraguay",
+    "El Salvador",
+    "Colombia",
+    "Haiti",
+    "USA"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Ecuador",
+    "Mexico",
+    "Bolivia",
+    "Canada"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Panama",
+    "Argentina",
+    "Cuba",
+    "Brazil"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Dominican Rep.",
+    "Costa Rica",
+    "Venezuela",
+    "Peru"
+   ]
+  }
+ ]
+}
