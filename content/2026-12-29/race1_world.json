@@ -1,0 +1,72 @@
+{
+ "seed": 996517,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Mexico",
+ "podium": [
+  "Mexico",
+  "Iceland",
+  "Germany"
+ ],
+ "duration": 44.4,
+ "courses": [
+  "funnel",
+  "plinko",
+  "cups",
+  "hourglass",
+  "spinners"
+ ],
+ "music": null,
+ "final": {
+  "seconds": 10.8,
+  "lead_changes_last_5s": 4,
+  "gap_px": 98,
+  "attempt": 20
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Kuwait",
+    "Turkey",
+    "Romania",
+    "Armenia",
+    "Netherlands",
+    "Azerbaijan"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "USA",
+    "Cameroon",
+    "Israel",
+    "Ukraine",
+    "Indonesia",
+    "Angola"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Portugal",
+    "Sudan",
+    "Egypt",
+    "India",
+    "Fiji",
+    "Uganda"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Jamaica",
+    "Brazil",
+    "Uruguay",
+    "Bosnia",
+    "Trinidad & Tobago",
+    "Ivory Coast"
+   ]
+  }
+ ]
+}

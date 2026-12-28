@@ -1,0 +1,72 @@
+{
+ "seed": 160432,
+ "theme": "world",
+ "countries": 30,
+ "winner": "France",
+ "podium": [
+  "France",
+  "Slovenia",
+  "Bangladesh"
+ ],
+ "duration": 50.2,
+ "courses": [
+  "hourglass",
+  "spinners",
+  "zigzag",
+  "plinko",
+  "funnel"
+ ],
+ "music": null,
+ "final": {
+  "seconds": 7.2,
+  "lead_changes_last_5s": 2,
+  "gap_px": 67,
+  "attempt": 1
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Algeria",
+    "Malaysia",
+    "Hungary",
+    "Iran",
+    "Egypt",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Panama",
+    "Honduras",
+    "Brazil",
+    "Indonesia",
+    "Turkey",
+    "Czechia"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Peru",
+    "Germany",
+    "India",
+    "Albania",
+    "Ireland",
+    "Libya"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Sudan",
+    "Qatar",
+    "Finland",
+    "Latvia",
+    "USA",
+    "Mexico"
+   ]
+  }
+ ]
+}

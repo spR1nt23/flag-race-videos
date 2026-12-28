@@ -1,0 +1,72 @@
+{
+ "seed": 553668,
+ "theme": "africa_me",
+ "countries": 30,
+ "winner": "Cameroon",
+ "podium": [
+  "Cameroon",
+  "Qatar",
+  "Algeria"
+ ],
+ "duration": 41.9,
+ "courses": [
+  "spinners",
+  "hourglass",
+  "cups",
+  "plinko",
+  "funnel"
+ ],
+ "music": null,
+ "final": {
+  "seconds": 6.7,
+  "lead_changes_last_5s": 2,
+  "gap_px": 39,
+  "attempt": 0
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Kuwait",
+    "Jordan",
+    "Iraq",
+    "Saudi Arabia",
+    "Nigeria",
+    "Iran"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Ghana",
+    "Ivory Coast",
+    "Yemen",
+    "Sudan",
+    "Tanzania",
+    "Angola"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Oman",
+    "Israel",
+    "Mali",
+    "Syria",
+    "Morocco",
+    "Bahrain"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Lebanon",
+    "Tunisia",
+    "Libya",
+    "UAE",
+    "Kenya",
+    "South Africa"
+   ]
+  }
+ ]
+}

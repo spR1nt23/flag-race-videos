@@ -146,6 +146,7 @@ class Enc:
         os.replace(self.tmp, self.path)
 
 # ---------------- scenes ----------------
+FINAL_STATS = {}
 def run_round(ri, nrounds, course_fn, alive, n_elim, rng, enc, snap=None):
     segs, spinners, bins, cname = course_fn()
     space = pymunk.Space(); space.gravity = (0, 1700)
@@ -162,6 +163,9 @@ def run_round(ri, nrounds, course_fn, alive, n_elim, rng, enc, snap=None):
         space.add(body, *shs); spin.append((body, ln, arms))
     order = alive[:]; rng.shuffle(order)
     sx0, sx1 = (L + 30, 840) if cname == "ZIGZAG" else (L + 30, RX - 30)
+    if n_elim == 0:      # final: start in the middle, so nobody free-falls along a side wall
+        half = len(order) * (2 * R + 6) / 2 + 2
+        sx0, sx1 = W / 2 - half, W / 2 + half
     cols = int((sx1 - sx0) // (2 * R + 6))
     gate_y = 245 + ((len(order) - 1) // cols + 1) * (2 * R + 4) + 6
     gate = pymunk.Segment(space.static_body, (L, gate_y), (RX, gate_y), 4); space.add(gate)
@@ -174,12 +178,14 @@ def run_round(ri, nrounds, course_fn, alive, n_elim, rng, enc, snap=None):
         space.add(b, sh); marbles[c] = [b, sh, 0.0]
     final = n_elim == 0
     n_go = len(alive) if final else len(alive) - n_elim
-    finished, t, gate_open, sub = [], 0.0, False, 4
+    finished, t, gate_open, sub, lead = [], 0.0, False, 4, []
     dt = 1 / (FPS * sub)
     while True:
         if not gate_open and t > 0.9: space.remove(gate); gate_open = True
-        for _ in range(sub): space.step(dt)
-        t += 1 / FPS
+        # final: slow motion once the leader is in the lower half, so the finish stays tense
+        n_sub = 1 if final and gate_open and marbles and max(m[0].position.y for m in marbles.values()) > 650 else sub
+        for _ in range(n_sub): space.step(dt)
+        t += n_sub * dt
         for c, m in list(marbles.items()):
             b = m[0]
             if b.position.y > FINISH_Y + R:
@@ -214,11 +220,17 @@ def run_round(ri, nrounds, course_fn, alive, n_elim, rng, enc, snap=None):
         text(ctx, "Comment your country!", W / 2, 1880, 44, align="center", rgb=(0.85, 0.85, 0.85))
         enc.put(surf)
         if snap is not None and enc.n in snap: surf.write_to_png(f"snap_{ri + 1}_{enc.n}.png")
-        if final and len(finished) >= 1 and t > 1.5 and (len(finished) >= n_go or t > 13): break
+        if final:
+            lead.append(max(marbles, key=lambda c: marbles[c][0].position.y) if marbles and not finished else None)
+            if finished or t > 25: break   # stop at the first finisher: the winner is open until the end
         if not final and (len(finished) >= n_go or t > 14): break
     for _ in range(int(FPS * 0.4)): enc.put(surf)
     rest = sorted(marbles, key=lambda c: -marbles[c][0].position.y)
     allr = finished + rest
+    if final:
+        last = [c for c in lead[-5 * FPS:] if c]
+        FINAL_STATS.update(seconds=round(len(lead) / FPS, 1), lead_changes_last_5s=sum(a != b for a, b in zip(last, last[1:])),
+                           gap_px=round(FINISH_Y + R - marbles[rest[0]][0].position.y) if rest else None)
     return allr[:n_go] if not final else allr, allr[n_go:]
 
 def results_card(enc, ri, elim, start_place):
@@ -244,7 +256,7 @@ def intro(enc, alive, theme):
         a = 1   # hook fully visible on the very first frame
         text(ctx, "WHICH COUNTRY", W / 2, 300, 96, align="center", alpha=a)
         text(ctx, "WINS?", W / 2, 420, 120, align="center", rgb=YELLOW, alpha=a)
-        text(ctx, f"{THEME_TITLE[theme]} MARBLE RACE", W / 2, 520, 50, align="center", rgb=(0.6, 0.85, 1), alpha=a)
+        fit_text(ctx, f"{THEME_TITLE[theme]} MARBLE RACE", W / 2, 520, 50, 940, align="center", rgb=(0.6, 0.85, 1), alpha=a)
         cols = 6
         for i, c in enumerate(alive):
             flag(ctx, c, 150 + (i % cols) * 156, 700 + (i // cols) * 160, 60, alpha=a)   # all flags from the first second
@@ -255,20 +267,14 @@ def intro(enc, alive, theme):
 
 def outro(enc, ranking):
     w = ranking[0]
-    for f in range(int(FPS * 4.5)):
+    for f in range(int(FPS * 1.8)):          # short reveal: the race itself fills the last seconds
         surf, ctx = new_frame()
-        p = min(1, f / 15); e = 1 - (1 - p) ** 3
-        text(ctx, "WINNER", W / 2, 330, 120, rgb=YELLOW, align="center", alpha=p)
-        flag(ctx, w, W / 2, 700, 60 + 180 * e)
-        fit_text(ctx, NAME[w], W / 2, 1080, 110, 960, align="center", alpha=p)
-        for i, c in enumerate(ranking[1:3]):
-            al = max(0, min(1, (f - 25 - i * 8) / 8))
-            y = 1260 + i * 150
-            text(ctx, ordinal(i + 2), 250, y + 20, 60, rgb=(0.8, 0.8, 0.8), align="right", alpha=al)
-            flag(ctx, c, 340, y, 52, alpha=al)
-            fit_text(ctx, NAME[c], 420, y + 20, 60, 600, rgb=(0.85, 0.85, 0.85), alpha=al)
-        al = max(0, min(1, (f - 50) / 10))
-        text(ctx, "Subscribe for the next race!", W / 2, 1700, 56, rgb=(1, 0.4, 0.4), align="center", alpha=al)
+        p = min(1, f / 6); e = 1 - (1 - p) ** 3
+        text(ctx, "WINNER", W / 2, 430, 120, rgb=YELLOW, align="center")
+        flag(ctx, w, W / 2, 800, 120 + 120 * e)
+        fit_text(ctx, NAME[w], W / 2, 1190, 110, 960, align="center")
+        text(ctx, "Did you guess it?", W / 2, 1420, 64, align="center", rgb=(0.7, 1, 0.7))
+        text(ctx, "Comment your country!", W / 2, 1530, 64, align="center")
         border(ctx)
         enc.put(surf)
 
@@ -297,14 +303,26 @@ def main():
     e = Enc(os.path.join(tmp, "00.mp4")); intro(e, alive, a.theme); e.close(); parts.append(e.path)
     place_bottom, ranking, log = len(alive), None, []
     for ri in range(nrounds):
+        if not elims[ri]:
+            # Final: try seeded variants and keep the closest finish (judged on margin only, never on the country)
+            best = None
+            for k in range(30):
+                e = Enc(os.path.join(tmp, f"final{k}.mp4")); FINAL_STATS.clear()
+                res, _ = run_round(ri, nrounds, courses[ri], alive, 0, random.Random(a.seed * 100 + k), e, snap)
+                e.close()
+                st = dict(FINAL_STATS, attempt=k)
+                gap = st["gap_px"] if st["gap_px"] is not None else 9999
+                score = gap + max(0, 2 - st["lead_changes_last_5s"]) * 150 + max(0, 4.5 - st["seconds"]) * 100
+                if best is None or score < best[0]: best = (score, e.path, res, st)
+                if score <= 120: break
+            _, path, ranking, st = best
+            FINAL_STATS.clear(); FINAL_STATS.update(st); parts.append(path)
+            continue
         e = Enc(os.path.join(tmp, f"{ri + 1:02d}.mp4"))
         safe, elim = run_round(ri, nrounds, courses[ri], alive, elims[ri], rng, e, snap)
-        if elims[ri]:
-            results_card(e, ri, elim, place_bottom - len(elim) + 1)
-            place_bottom -= len(elim); alive = [c for c in alive if c in safe]
-            log.append({"round": ri + 1, "eliminated": [NAME[c] for c in elim]})
-        else:
-            ranking = safe
+        results_card(e, ri, elim, place_bottom - len(elim) + 1)
+        place_bottom -= len(elim); alive = [c for c in alive if c in safe]
+        log.append({"round": ri + 1, "eliminated": [NAME[c] for c in elim]})
         e.close(); parts.append(e.path)
     e = Enc(os.path.join(tmp, "99.mp4")); outro(e, ranking); e.close(); parts.append(e.path)
     with open(os.path.join(tmp, "list.txt"), "w") as fh:
@@ -323,7 +341,7 @@ def main():
     shutil.rmtree(tmp)
     res = {"seed": a.seed, "theme": a.theme, "countries": n, "winner": NAME[ranking[0]],
            "podium": [NAME[c] for c in ranking[:3]], "duration": round(dur, 1),
-           "courses": [c.__name__[2:] for c in courses], "music": os.path.basename(a.music) if a.music else None, "rounds": log}
+           "courses": [c.__name__[2:] for c in courses], "music": os.path.basename(a.music) if a.music else None, "final": FINAL_STATS, "rounds": log}
     if a.json:
         with open(a.json, "w") as fh: json.dump(res, fh, indent=1, ensure_ascii=False)
     print(json.dumps(res, ensure_ascii=False))
