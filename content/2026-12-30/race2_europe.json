@@ -1,0 +1,72 @@
+{
+ "seed": 675107,
+ "theme": "europe",
+ "countries": 30,
+ "winner": "Lithuania",
+ "podium": [
+  "Lithuania",
+  "Ireland",
+  "Romania"
+ ],
+ "duration": 52.0,
+ "courses": [
+  "hourglass",
+  "spinners",
+  "zigzag",
+  "cups",
+  "plinko"
+ ],
+ "music": null,
+ "final": {
+  "seconds": 11.5,
+  "lead_changes_last_5s": 3,
+  "gap_px": 143,
+  "attempt": 18
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Netherlands",
+    "Estonia",
+    "Iceland",
+    "Albania",
+    "Switzerland",
+    "Slovakia"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Bulgaria",
+    "Sweden",
+    "Italy",
+    "Belgium",
+    "Germany",
+    "Hungary"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Ukraine",
+    "Turkey",
+    "Norway",
+    "Finland",
+    "Croatia",
+    "Bosnia"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Armenia",
+    "Czechia",
+    "Georgia",
+    "Spain",
+    "France",
+    "Latvia"
+   ]
+  }
+ ]
+}

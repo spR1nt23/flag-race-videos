@@ -1,0 +1,72 @@
+{
+ "seed": 129511,
+ "theme": "world",
+ "countries": 30,
+ "winner": "India",
+ "podium": [
+  "India",
+  "Kuwait",
+  "Uzbekistan"
+ ],
+ "duration": 47.1,
+ "courses": [
+  "zigzag",
+  "funnel",
+  "spinners",
+  "plinko",
+  "cups"
+ ],
+ "music": null,
+ "final": {
+  "seconds": 6.4,
+  "lead_changes_last_5s": 3,
+  "gap_px": 47,
+  "attempt": 1
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "New Zealand",
+    "Turkey",
+    "Lebanon",
+    "Germany",
+    "Syria",
+    "Mali"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Ukraine",
+    "Trinidad & Tobago",
+    "Brazil",
+    "Georgia",
+    "Iceland",
+    "Romania"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "UAE",
+    "Nepal",
+    "Libya",
+    "Mexico",
+    "USA",
+    "Israel"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Iran",
+    "Uruguay",
+    "Sweden",
+    "Ivory Coast",
+    "Ghana",
+    "Greece"
+   ]
+  }
+ ]
+}

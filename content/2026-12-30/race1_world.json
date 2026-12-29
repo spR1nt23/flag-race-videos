@@ -1,0 +1,72 @@
+{
+ "seed": 332095,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Belgium",
+ "podium": [
+  "Belgium",
+  "Lithuania",
+  "Albania"
+ ],
+ "duration": 51.8,
+ "courses": [
+  "zigzag",
+  "spinners",
+  "cups",
+  "funnel",
+  "plinko"
+ ],
+ "music": null,
+ "final": {
+  "seconds": 12.6,
+  "lead_changes_last_5s": 4,
+  "gap_px": 99,
+  "attempt": 13
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Hungary",
+    "Portugal",
+    "Slovakia",
+    "Mexico",
+    "Cuba",
+    "Senegal"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Poland",
+    "USA",
+    "Chile",
+    "South Korea",
+    "Jordan",
+    "Fiji"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Germany",
+    "Ireland",
+    "Ukraine",
+    "Switzerland",
+    "Algeria",
+    "India"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Latvia",
+    "Ghana",
+    "Dominican Rep.",
+    "Estonia",
+    "Indonesia",
+    "Turkey"
+   ]
+  }
+ ]
+}
