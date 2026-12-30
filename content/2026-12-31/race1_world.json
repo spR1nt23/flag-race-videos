@@ -1,0 +1,72 @@
+{
+ "seed": 923496,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Pakistan",
+ "podium": [
+  "Pakistan",
+  "Peru",
+  "Belgium"
+ ],
+ "duration": 49.1,
+ "courses": [
+  "hourglass",
+  "plinko",
+  "spinners",
+  "zigzag",
+  "cups"
+ ],
+ "music": null,
+ "final": {
+  "seconds": 7.8,
+  "lead_changes_last_5s": 2,
+  "gap_px": 114,
+  "attempt": 1
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "France",
+    "Ivory Coast",
+    "Iran",
+    "Uganda",
+    "Ireland",
+    "Mexico"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Ecuador",
+    "Netherlands",
+    "Morocco",
+    "Serbia",
+    "Syria",
+    "Indonesia"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Singapore",
+    "Turkey",
+    "Dominican Rep.",
+    "USA",
+    "Czechia",
+    "Latvia"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Cameroon",
+    "Yemen",
+    "Brazil",
+    "Finland",
+    "Nepal",
+    "Croatia"
+   ]
+  }
+ ]
+}

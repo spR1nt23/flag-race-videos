@@ -1,0 +1,72 @@
+{
+ "seed": 249093,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Germany",
+ "podium": [
+  "Germany",
+  "Thailand",
+  "Syria"
+ ],
+ "duration": 41.9,
+ "courses": [
+  "spinners",
+  "hourglass",
+  "cups",
+  "plinko",
+  "funnel"
+ ],
+ "music": null,
+ "final": {
+  "seconds": 6.5,
+  "lead_changes_last_5s": 4,
+  "gap_px": 52,
+  "attempt": 0
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "India",
+    "Brazil",
+    "Ireland",
+    "Turkey",
+    "Ecuador",
+    "Uzbekistan"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Bosnia",
+    "Mexico",
+    "Panama",
+    "Qatar",
+    "Belgium",
+    "Indonesia"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Portugal",
+    "Ivory Coast",
+    "Bolivia",
+    "Bangladesh",
+    "Denmark",
+    "El Salvador"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Ethiopia",
+    "USA",
+    "Tunisia",
+    "China",
+    "Dominican Rep.",
+    "Cuba"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "seed": 120145,
+ "theme": "asia",
+ "countries": 29,
+ "winner": "Armenia",
+ "podium": [
+  "Armenia",
+  "Iran",
+  "Vietnam"
+ ],
+ "duration": 51.8,
+ "courses": [
+  "zigzag",
+  "hourglass",
+  "cups",
+  "plinko",
+  "spinners"
+ ],
+ "music": null,
+ "final": {
+  "seconds": 10.7,
+  "lead_changes_last_5s": 2,
+  "gap_px": 21,
+  "attempt": 0
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Saudi Arabia",
+    "Lebanon",
+    "Azerbaijan",
+    "Japan",
+    "Mongolia",
+    "UAE"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Qatar",
+    "Thailand",
+    "India",
+    "Sri Lanka",
+    "Georgia",
+    "Kazakhstan"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Pakistan",
+    "Philippines",
+    "Turkey",
+    "Nepal",
+    "Iraq",
+    "Indonesia"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Malaysia",
+    "South Korea",
+    "Jordan",
+    "Singapore",
+    "Uzbekistan"
+   ]
+  }
+ ]
+}
