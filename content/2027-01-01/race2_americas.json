@@ -1,0 +1,65 @@
+{
+ "seed": 21122,
+ "theme": "americas",
+ "countries": 23,
+ "winner": "Honduras",
+ "podium": [
+  "Honduras",
+  "Chile",
+  "Cuba"
+ ],
+ "duration": 46.8,
+ "courses": [
+  "cups",
+  "zigzag",
+  "spinners",
+  "hourglass",
+  "funnel"
+ ],
+ "music": null,
+ "final": {
+  "seconds": 7.0,
+  "lead_changes_last_5s": 4,
+  "gap_px": 79,
+  "attempt": 3
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Costa Rica",
+    "Brazil",
+    "Haiti",
+    "Peru",
+    "Argentina"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Trinidad & Tobago",
+    "Jamaica",
+    "Bolivia",
+    "Mexico"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Guatemala",
+    "Canada",
+    "Uruguay",
+    "Paraguay"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Venezuela",
+    "El Salvador",
+    "Panama",
+    "Colombia"
+   ]
+  }
+ ]
+}

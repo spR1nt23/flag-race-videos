@@ -1,0 +1,72 @@
+{
+ "seed": 44775,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Czechia",
+ "podium": [
+  "Czechia",
+  "Denmark",
+  "South Korea"
+ ],
+ "duration": 47.5,
+ "courses": [
+  "spinners",
+  "funnel",
+  "zigzag",
+  "hourglass",
+  "cups"
+ ],
+ "music": null,
+ "final": {
+  "seconds": 6.5,
+  "lead_changes_last_5s": 2,
+  "gap_px": 47,
+  "attempt": 5
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Trinidad & Tobago",
+    "Indonesia",
+    "Kuwait",
+    "Sri Lanka",
+    "Albania",
+    "Georgia"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Kenya",
+    "Bangladesh",
+    "Italy",
+    "Algeria",
+    "Slovakia",
+    "Morocco"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "USA",
+    "Turkey",
+    "Panama",
+    "Brazil",
+    "Philippines",
+    "Lebanon"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Netherlands",
+    "Colombia",
+    "Honduras",
+    "Slovenia",
+    "Poland",
+    "Uruguay"
+   ]
+  }
+ ]
+}

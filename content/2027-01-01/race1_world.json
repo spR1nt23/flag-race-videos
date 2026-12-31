@@ -1,0 +1,72 @@
+{
+ "seed": 657462,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Brazil",
+ "podium": [
+  "Brazil",
+  "Philippines",
+  "Jamaica"
+ ],
+ "duration": 51.5,
+ "courses": [
+  "cups",
+  "zigzag",
+  "plinko",
+  "spinners",
+  "hourglass"
+ ],
+ "music": null,
+ "final": {
+  "seconds": 10.7,
+  "lead_changes_last_5s": 2,
+  "gap_px": 47,
+  "attempt": 17
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Azerbaijan",
+    "Tanzania",
+    "Nepal",
+    "Ukraine",
+    "Malaysia",
+    "Cameroon"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Mexico",
+    "Saudi Arabia",
+    "South Africa",
+    "Indonesia",
+    "Chile",
+    "Turkey"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Costa Rica",
+    "El Salvador",
+    "Uganda",
+    "Kuwait",
+    "Estonia",
+    "Paraguay"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Denmark",
+    "Bulgaria",
+    "India",
+    "Germany",
+    "Norway",
+    "USA"
+   ]
+  }
+ ]
+}
