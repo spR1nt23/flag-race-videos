@@ -1,0 +1,72 @@
+{
+ "seed": 686820,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Iceland",
+ "podium": [
+  "Iceland",
+  "Iran",
+  "India"
+ ],
+ "duration": 43.3,
+ "courses": [
+  "plinko",
+  "funnel",
+  "spinners",
+  "cups",
+  "hourglass"
+ ],
+ "music": null,
+ "final": {
+  "seconds": 10.0,
+  "lead_changes_last_5s": 4,
+  "gap_px": 68,
+  "attempt": 7
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Nepal",
+    "Algeria",
+    "Colombia",
+    "UAE",
+    "Germany",
+    "Estonia"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Denmark",
+    "Turkey",
+    "Nigeria",
+    "Israel",
+    "Albania",
+    "Hungary"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "France",
+    "Norway",
+    "Bahrain",
+    "Czechia",
+    "Indonesia",
+    "Azerbaijan"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Brazil",
+    "Mexico",
+    "USA",
+    "Costa Rica",
+    "Sri Lanka",
+    "New Zealand"
+   ]
+  }
+ ]
+}

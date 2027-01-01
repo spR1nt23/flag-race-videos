@@ -1,0 +1,72 @@
+{
+ "seed": 32751,
+ "theme": "africa_me",
+ "countries": 30,
+ "winner": "Bahrain",
+ "podium": [
+  "Bahrain",
+  "Angola",
+  "Ivory Coast"
+ ],
+ "duration": 52.8,
+ "courses": [
+  "zigzag",
+  "spinners",
+  "funnel",
+  "hourglass",
+  "plinko"
+ ],
+ "music": null,
+ "final": {
+  "seconds": 12.4,
+  "lead_changes_last_5s": 3,
+  "gap_px": 53,
+  "attempt": 21
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Syria",
+    "Egypt",
+    "Kuwait",
+    "Tanzania",
+    "Ethiopia",
+    "South Africa"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Algeria",
+    "Nigeria",
+    "Jordan",
+    "Libya",
+    "Saudi Arabia",
+    "Sudan"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Senegal",
+    "Iran",
+    "Morocco",
+    "Yemen",
+    "Tunisia",
+    "Cameroon"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Turkey",
+    "Ghana",
+    "Israel",
+    "Kenya",
+    "Uganda",
+    "Qatar"
+   ]
+  }
+ ]
+}

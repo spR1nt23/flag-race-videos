@@ -1,0 +1,72 @@
+{
+ "seed": 473860,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Lebanon",
+ "podium": [
+  "Lebanon",
+  "Thailand",
+  "USA"
+ ],
+ "duration": 49.0,
+ "courses": [
+  "funnel",
+  "cups",
+  "zigzag",
+  "hourglass",
+  "plinko"
+ ],
+ "music": null,
+ "final": {
+  "seconds": 10.4,
+  "lead_changes_last_5s": 1,
+  "gap_px": 53,
+  "attempt": 13
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Ukraine",
+    "Romania",
+    "Guatemala",
+    "Armenia",
+    "India",
+    "Brazil"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Hungary",
+    "Bosnia",
+    "Jordan",
+    "Ethiopia",
+    "Norway",
+    "Spain"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Kazakhstan",
+    "Denmark",
+    "Mali",
+    "Finland",
+    "South Africa",
+    "Trinidad & Tobago"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Mexico",
+    "Honduras",
+    "Kenya",
+    "Indonesia",
+    "Germany",
+    "New Zealand"
+   ]
+  }
+ ]
+}
