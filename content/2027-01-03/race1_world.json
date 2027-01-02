@@ -1,0 +1,72 @@
+{
+ "seed": 489498,
+ "theme": "world",
+ "countries": 30,
+ "winner": "South Korea",
+ "podium": [
+  "South Korea",
+  "USA",
+  "Trinidad & Tobago"
+ ],
+ "duration": 46.1,
+ "courses": [
+  "cups",
+  "spinners",
+  "funnel",
+  "hourglass",
+  "plinko"
+ ],
+ "music": null,
+ "final": {
+  "seconds": 12.3,
+  "lead_changes_last_5s": 3,
+  "gap_px": 99,
+  "attempt": 0
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Jordan",
+    "Iceland",
+    "Brazil",
+    "Paraguay",
+    "Turkey",
+    "Latvia"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "India",
+    "Kazakhstan",
+    "Uruguay",
+    "United Kingdom",
+    "Greece",
+    "Ivory Coast"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Denmark",
+    "Czechia",
+    "Ethiopia",
+    "Argentina",
+    "Indonesia",
+    "Ecuador"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Senegal",
+    "Mexico",
+    "Mali",
+    "China",
+    "Australia",
+    "Cameroon"
+   ]
+  }
+ ]
+}

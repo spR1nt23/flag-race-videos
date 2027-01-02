@@ -1,0 +1,72 @@
+{
+ "seed": 229197,
+ "theme": "europe",
+ "countries": 30,
+ "winner": "Greece",
+ "podium": [
+  "Greece",
+  "Armenia",
+  "Romania"
+ ],
+ "duration": 44.2,
+ "courses": [
+  "funnel",
+  "hourglass",
+  "plinko",
+  "cups",
+  "spinners"
+ ],
+ "music": null,
+ "final": {
+  "seconds": 10.5,
+  "lead_changes_last_5s": 3,
+  "gap_px": 14,
+  "attempt": 2
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Portugal",
+    "Slovenia",
+    "Azerbaijan",
+    "France",
+    "Lithuania",
+    "Ukraine"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Iceland",
+    "Denmark",
+    "Austria",
+    "Georgia",
+    "Ireland",
+    "Belgium"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "United Kingdom",
+    "Serbia",
+    "Poland",
+    "Italy",
+    "Turkey",
+    "Latvia"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Switzerland",
+    "Hungary",
+    "Estonia",
+    "Croatia",
+    "Spain",
+    "Slovakia"
+   ]
+  }
+ ]
+}

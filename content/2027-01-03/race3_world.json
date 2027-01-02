@@ -1,0 +1,72 @@
+{
+ "seed": 371739,
+ "theme": "world",
+ "countries": 30,
+ "winner": "Brazil",
+ "podium": [
+  "Brazil",
+  "Norway",
+  "South Korea"
+ ],
+ "duration": 50.3,
+ "courses": [
+  "funnel",
+  "cups",
+  "zigzag",
+  "hourglass",
+  "plinko"
+ ],
+ "music": null,
+ "final": {
+  "seconds": 11.5,
+  "lead_changes_last_5s": 1,
+  "gap_px": 4,
+  "attempt": 3
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "eliminated": [
+    "Nigeria",
+    "Austria",
+    "Armenia",
+    "Germany",
+    "Turkey",
+    "Argentina"
+   ]
+  },
+  {
+   "round": 2,
+   "eliminated": [
+    "Cuba",
+    "Japan",
+    "Bulgaria",
+    "India",
+    "New Zealand",
+    "Indonesia"
+   ]
+  },
+  {
+   "round": 3,
+   "eliminated": [
+    "Albania",
+    "Denmark",
+    "Ivory Coast",
+    "USA",
+    "Venezuela",
+    "Sri Lanka"
+   ]
+  },
+  {
+   "round": 4,
+   "eliminated": [
+    "Singapore",
+    "France",
+    "Kazakhstan",
+    "Nepal",
+    "Mexico",
+    "Syria"
+   ]
+  }
+ ]
+}
